@@ -1,3 +1,0 @@
-option('enable-translations-and-appdata', type: 'boolean', value: true)
-option('use-uuid-as-binary-name', type: 'boolean', value: false)
-
